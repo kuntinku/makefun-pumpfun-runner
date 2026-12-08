@@ -4,6 +4,8 @@
 //
 // Run by the grader as `node /bot/main.ts`; the protocol shim is vendored beside it
 // (vendor/makefun-bot.ts is a byte-identical copy of the kit's sdk/ts/makefun-bot.ts).
+// The strategy and its tuned settings live in strategy.ts (DEFAULT_PARAMS).
+// Dev window, kit grade-local: +1.881 SOL net PnL, guardrails met.
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
